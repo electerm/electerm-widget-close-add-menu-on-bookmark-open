@@ -1,0 +1,32 @@
+{
+  "name": "close-add-menu-on-bookmark-open",
+  "version": "1.0.0",
+  "description": "Close the tab bar’s + menu when you open a bookmark from it.",
+  "electerm": {
+    "name": "Close bookmark picker after opening",
+    "type": "instance",
+    "singleInstance": true,
+    "assets": { "js": ["main.js"] },
+    "configs": [
+      {
+        "name": "autoRun",
+        "type": "boolean",
+        "label": "Start with Electerm",
+        "description": "Run this widget each time Electerm starts.",
+        "default": true
+      }
+    ],
+    "i18n": {
+      "zh_cn": {
+        "name": "打开书签后收起菜单",
+        "description": "从标签栏的「+」菜单打开书签后，自动收起该菜单。",
+        "configs": {
+          "autoRun": {
+            "label": "随 Electerm 启动",
+            "description": "每次启动 Electerm 时自动运行此插件。"
+          }
+        }
+      }
+    }
+  }
+}
