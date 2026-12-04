@@ -3,6 +3,7 @@
   "version": "1.0.0",
   "description": "Close the tab bar’s + menu when you open a bookmark from it.",
   "electerm": {
+    "id": "close-add-menu-on-bookmark-open",
     "name": "Close bookmark picker after opening",
     "type": "instance",
     "singleInstance": true,
