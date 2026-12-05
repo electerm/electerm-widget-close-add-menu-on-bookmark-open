@@ -1,6 +1,6 @@
 # Close bookmark picker after opening
 
-[简体中文](README_CN.md)
+[简体中文](README_CN.md) · [Electerm documentation](https://docs.electerm.org)
 
 Open a bookmark from the tab bar’s **+** menu. Once its tab opens, the widget closes that menu so you can use the new tab immediately.
 
