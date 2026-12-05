@@ -1,6 +1,6 @@
 # 打开书签后收起菜单
 
-[English](README.md)
+[English](README.md) · [Electerm 文档](https://docs.electerm.org)
 
 从标签栏的 **+** 菜单打开书签时，插件会在新标签页打开后自动收起菜单，方便你直接使用新标签页。
 
